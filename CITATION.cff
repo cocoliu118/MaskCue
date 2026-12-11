@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use MaskCue, please cite the accompanying manuscript."
+title: "MaskCue: Adaptive Inference with Mask Evidence for Zero-Shot Camouflaged Object Detection"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Yuji
+  - family-names: Zhu
+    given-names: Guopu
+  - family-names: Yu
+    given-names: Zixuan
+  - family-names: Cheung
+    given-names: Yiu-ming
+  - family-names: Zhou
+    given-names: Yicong
+  - family-names: Zhang
+    given-names: Hongli
+  - family-names: Kwong
+    given-names: Sam
